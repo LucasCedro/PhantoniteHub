@@ -20,3 +20,7 @@ credentials.json
 node_modules/
 __pycache__/
 *.pyc
+
+# diário pessoal da oficina (fora do Git)
+oficina62.json
+jornada-pentest-transicao*.json
